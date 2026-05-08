@@ -89,7 +89,8 @@ img {
 }
 
 .topbar-inner {
-  min-height: 80px;
+  min-height: 92px;
+  padding: 14px 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -100,6 +101,12 @@ img {
   display: flex;
   align-items: center;
   gap: 14px;
+}
+
+.brand-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
 }
 
 .brand-mark {
@@ -125,6 +132,20 @@ img {
   font-size: 0.88rem;
 }
 
+.brand-visit {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(22, 48, 43, 0.08);
+  background: rgba(255, 255, 255, 0.6);
+  color: rgba(22, 48, 43, 0.74);
+  font-size: 0.74rem;
+  font-style: normal;
+  line-height: 1.2;
+}
+
 .nav {
   display: flex;
   align-items: center;
@@ -138,11 +159,18 @@ img {
 }
 
 .nav-cta {
-  padding: 12px 18px;
+  padding: 9px 16px;
   border-radius: 999px;
-  background: var(--forest);
-  color: white;
-  box-shadow: 0 14px 30px rgba(33, 70, 63, 0.18);
+  border: 1px solid rgba(234, 109, 82, 0.26);
+  background: rgba(255, 250, 243, 0.94);
+  color: #cf4b3f;
+  box-shadow: 0 10px 22px rgba(33, 70, 63, 0.1);
+  line-height: 1.1;
+}
+
+.nav-cta:hover {
+  color: #bb3e33;
+  background: white;
 }
 
 .hero {
@@ -826,9 +854,19 @@ section {
     align-items: flex-start;
   }
 
+  .topbar-inner {
+    min-height: auto;
+    padding: 16px 0 18px;
+    gap: 16px;
+  }
+
   .nav {
     flex-wrap: wrap;
     gap: 14px;
+  }
+
+  .brand-visit {
+    font-size: 0.72rem;
   }
 
   .services-grid,

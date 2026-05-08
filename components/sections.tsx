@@ -29,6 +29,8 @@ function SectionHeading({ title, description }: SectionHeadingProps) {
 }
 
 export function Header() {
+  const visitHours = contactItems.find((item) => item.label === "营业时间")?.value;
+
   return (
     <header className="topbar">
       <div className="container topbar-inner">
@@ -37,6 +39,7 @@ export function Header() {
           <div className="brand-copy">
             <strong>泡泡爪宠物洗护店</strong>
             <span>让洗护变成一次放松的小度假</span>
+            {visitHours ? <small className="brand-visit">到店时间 · {visitHours}</small> : null}
           </div>
         </a>
         <nav className="nav" aria-label="页面导航">
